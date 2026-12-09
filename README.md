@@ -9,9 +9,8 @@ Available at: https://codon-optimizer.streamlit.app
 
 - **Target organism**: 9 built-in codon usage tables (Kazusa CUTG-derived):
   *E. coli*, *B. subtilis*, *S. cerevisiae*, *C. elegans*, *D. melanogaster*,
-  human, mouse (x2), chicken — plus a **custom codon table** pasted in the
-  codon usage database (Kazusa CUTG) web format, e.g.
-  `UUU 26.1(170666) UCU 23.5(153557) ...` (all 64 codons; U or T spelling).
+  *Homo sapiens*, *Mus musculus*, *Mus musculus domesticus*, *Gallus gallus*; plus a **custom codon table** pasted in the
+  codon usage database (Kazusa CUTG) web format.
 - **Desired expression level**: high (maximise CAI), medium (moderate CAI), or
   low (deliberate rare-codon enrichment, e.g. for folding-sensitive proteins).
 - **Restriction sites to avoid**: pick from common sites or specify any
@@ -25,5 +24,4 @@ Available at: https://codon-optimizer.streamlit.app
   note for the mature N-terminus.
 - **Outputs**: optimised DNA (FASTA + text download), a CSV design report
   (sequence name, parameters, optimised sequence, CAI / GC / GC3 / hairpin
-  metrics), a quality report, and a guaranteed back-translation check (DNA
-  translates exactly to your input protein).
+  metrics), a quality report, and a guaranteed back-translation check.
