@@ -1,6 +1,6 @@
 # Codon Optimiser
 
-A browser-based web app that reverse-translates any **protein sequence** into a
+A website that reverse-translates any **protein sequence** into a
 **DNA sequence** optimised for a target organism and desired expression level.
 
 Available at: https://codon-optimizer.streamlit.app
